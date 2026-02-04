@@ -1,0 +1,78 @@
+{
+    "caja": 2e-9,
+    "dt": 0.2e-17,
+    "frames": 10000,
+    "pasos": 20,
+    "ke": 8.9875517873681764e9,
+    "kB": 1.380649e-23,
+    "t0": 500,
+    "moleculas": [
+        {
+            "nombre": "hidrogeno",
+            "numero": 4,
+            "tipo": 0,
+            "diametro": 9.8e-11,
+            "epsilon": {
+                "oxigeno": 2.287e-21,
+                "hidrogeno": 5.194e-22
+            },
+            "sigma": {
+                "hidrogeno": 9.8e-11,
+                "oxigeno": 2.04845e-10
+            },
+            "carga": 6.56e-20,
+            "masa": 1.6726219e-27,
+            "bonds": {
+                "oxigeno": {
+                    "kr": 7.4e4,
+                    "r0": 9.611e-11,
+                    "angulo": 1.9111,
+                    "ka": 1.765e4
+                }
+            }
+        },
+        {
+            "nombre": "oxigeno",
+            "numero": 2,
+            "tipo": 1,
+            "diametro": 3.1169e-10,
+            "epsilon": {
+                "oxigeno": 1.0e-20,
+                "hidrogeno": 2.287e-21
+            },
+            "sigma": {
+                "oxigeno": 3.1169e-10,
+                "hidrogeno": 2.04845e-10
+            },
+            "carga": -1.312e-19,
+            "masa": 2.6567626e-26,
+            "bonds": {
+                "hidrogeno": {
+                    "kr": 7.4e4,
+                    "r0": 9.611e-11,
+                    "angulo": 1.9111,
+                    "ka": 1.765e4
+                }
+            }
+        },
+        {
+            "nombre": "helio",
+            "numero": 0,
+            "tipo": 2,
+            "diametro": 2.63e-10,
+            "epsilon": {
+                "helio": 1.63e-21,
+                "hidrogeno": 0.0,
+                "oxigeno": 0.0
+            },
+            "sigma": {
+                "helio": 2.63e-10,
+                "hidrogeno": 0.0,
+                "oxigeno": 0.0
+            },
+            "carga": 0.0,
+            "masa": 6.6464764e-27,
+            "bonds": {}
+        }
+    ]
+}
